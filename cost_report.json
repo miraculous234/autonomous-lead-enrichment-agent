@@ -1,0 +1,27 @@
+{
+    "companies": [
+        {
+            "domain": "postman.com",
+            "prompt_tokens": 1620,
+            "completion_tokens": 765,
+            "total_tokens": 2385
+        },
+        {
+            "domain": "supabase.com",
+            "prompt_tokens": 1484,
+            "completion_tokens": 398,
+            "total_tokens": 1882
+        },
+        {
+            "domain": "vapi.ai",
+            "prompt_tokens": 1595,
+            "completion_tokens": 597,
+            "total_tokens": 2192
+        }
+    ],
+    "total_prompt_tokens": 4699,
+    "total_completion_tokens": 1760,
+    "total_tokens": 6459,
+    "estimated_cost_usd": null,
+    "cost_note": "Configure verified model pricing before estimating cost."
+}

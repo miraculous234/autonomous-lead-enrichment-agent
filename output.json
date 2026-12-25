@@ -1,0 +1,79 @@
+[
+    {
+        "domain": "postman.com",
+        "company_overview": "Postman provides a leading API platform that streamlines the entire API lifecycle and enables collaborative development. It serves millions of developers and hundreds of thousands of companies worldwide.",
+        "target_audience": "Software developers, engineering teams, and enterprises that design, test, and manage APIs.",
+        "contact_points": [
+            {
+                "email": "help@postman.com"
+            }
+        ],
+        "leadership_team": [
+            {
+                "name": "Abhinav Asthana",
+                "role": "CEO & Co-Founder",
+                "linkedin_url": null
+            },
+            {
+                "name": "Ankit Sobti",
+                "role": "CTO & Co-Founder",
+                "linkedin_url": null
+            },
+            {
+                "name": "Abhijit Kane",
+                "role": "Co-Founder",
+                "linkedin_url": null
+            }
+        ],
+        "data_confidence_score": 0.85,
+        "missing_information": [],
+        "sources": [
+            "https://www.postman.com/company/contact-sales",
+            "https://www.postman.com/company/about-postman",
+            "https://www.postman.com/company/contact-us",
+            "https://www.postman.com/pricing",
+            "https://www.postman.com/company/press-media"
+        ]
+    },
+    {
+        "domain": "supabase.com",
+        "company_overview": "Supabase provides a fully managed Postgres‑based backend platform with auto‑generated APIs, authentication, storage, edge functions, and AI‑ready extensions. It targets teams building production‑grade AI applications that need scalable, secure infrastructure without extensive DevOps overhead.",
+        "target_audience": "Innovation teams, AI developers, citizen developers, and enterprises seeking a turnkey Postgres backend for rapid prototyping to production.",
+        "contact_points": [],
+        "leadership_team": [],
+        "data_confidence_score": 0.75,
+        "missing_information": [
+            "public email address",
+            "leadership names and titles",
+            "No public contact emails identified",
+            "No leadership members identified"
+        ],
+        "sources": [
+            "https://supabase.com/solutions/innovation-teams"
+        ]
+    },
+    {
+        "domain": "vapi.ai",
+        "company_overview": "Vapi provides a platform for building, testing, and deploying advanced voice AI agents with enterprise‑grade features such as scalability, compliance, and real‑time monitoring. It offers pay‑as‑you‑go and subscription plans targeting developers to large enterprises.",
+        "target_audience": "Developers, startups, and large enterprises that need scalable voice AI solutions, including teams building voice agents, contact‑center operations, and regulated industries requiring HIPAA/SOC2 compliance.",
+        "contact_points": [],
+        "leadership_team": [
+            {
+                "name": "Jason Mitura",
+                "role": "VP of Software Development",
+                "linkedin_url": null
+            }
+        ],
+        "data_confidence_score": 0.75,
+        "missing_information": [
+            "public email address",
+            "complete leadership roster",
+            "detailed contact phone numbers",
+            "No public contact emails identified"
+        ],
+        "sources": [
+            "https://vapi.ai/pricing",
+            "https://vapi.ai"
+        ]
+    }
+]
